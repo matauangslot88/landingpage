@@ -1,0 +1,2370 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+  <!-- ======================== JUDUL & META ======================== -->
+  <title>NONO4D - Link Alternatif Toto 4D Khusus Login & Daftar Terbaru</title>
+  <meta name="description"
+    content="NONO4D memberikan link alternatif toto 4d khusus bagi pengguna, untuk login dan daftar terbaru yang membuat permainan semakin mudah dijangkau dan di akses." />
+  <meta name="robots" content="INDEX,FOLLOW" />
+  <meta name="keywords" content="NONO4D, NONO4D daftar, NONO4D login, NONO4D link alternatif" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=5, minimum-scale=1, user-scalable=yes" />
+  <meta name="MobileOptimized" content="width">
+  <meta name="HandheldFriendly" content="true">
+
+  <!-- ======================== CANONICAL ======================== -->
+  <link rel="canonical" href="https://thekatarniasarai.com/" />
+  <link rel="amphtml" href="https://thekatarniasarai.com/amp-content/" />
+  <link rel="alternate" hreflang="id-id" href="https://thekatarniasarai.com/">
+  <link rel="alternate" href="https://thekatarniasarai.com/">
+  <link rel="alternate" hreflang="id" href="https://thekatarniasarai.com/">
+  <link rel="alternate" hreflang="en" href="https://thekatarniasarai.com/">    
+  <link rel="alternate" hreflang="x-default" href="https://thekatarniasarai.com/">
+
+  <meta name="page google.com" content="https://www.google.com/search?q=NONO4D">
+  <meta name="page google.co.id" content="https://www.google.co.id/search?q=NONO4D">
+  <meta name="page google.com" content="https://www.google.com/search?q=NONO4D">
+  <meta name="page google.co.id" content="https://www.google.co.id/search?q=NONO4D">
+
+  <!-- ======================== FAVICON ======================== -->
+  <!--
+  GANTI URL FAVICON DI BAWAH INI:
+  - Ganti value href dengan URL favicon Anda (.ico / .png / .svg)
+-->
+  <link rel="icon"
+    href="https://blogger.googleusercontent.com/img/a/AVvXsEgfBqgUeSIByDcCd-ONL1FsW2GBXZZ4-ooT6x0uWMUBfekAwF1w9uqGDGwjUc-97ZXWVKhpiUSx5HDBsdZcOfjG9_f2cdRijWYPmVsqujxbeONM5UH4t4R6GGxr9zewgJRTCrXLJLVjnPbBhUB3HAA7F-5tvdLLqVzJfEJCmFnqEY5HfcPg0UMctRzDAR4"
+    type="image/x-icon" />
+  <link rel="shortcut icon"
+    href="https://blogger.googleusercontent.com/img/a/AVvXsEgfBqgUeSIByDcCd-ONL1FsW2GBXZZ4-ooT6x0uWMUBfekAwF1w9uqGDGwjUc-97ZXWVKhpiUSx5HDBsdZcOfjG9_f2cdRijWYPmVsqujxbeONM5UH4t4R6GGxr9zewgJRTCrXLJLVjnPbBhUB3HAA7F-5tvdLLqVzJfEJCmFnqEY5HfcPg0UMctRzDAR4"
+    type="image/x-icon" />
+  <link rel="apple-touch-icon" sizes="180x180"
+    href="https://blogger.googleusercontent.com/img/a/AVvXsEgfBqgUeSIByDcCd-ONL1FsW2GBXZZ4-ooT6x0uWMUBfekAwF1w9uqGDGwjUc-97ZXWVKhpiUSx5HDBsdZcOfjG9_f2cdRijWYPmVsqujxbeONM5UH4t4R6GGxr9zewgJRTCrXLJLVjnPbBhUB3HAA7F-5tvdLLqVzJfEJCmFnqEY5HfcPg0UMctRzDAR4" />
+
+  <!-- ======================== GOOGLE FONT ======================== -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- ======================== BANNER SCRIPT ======================== -->
+  <!--
+  GANTI BANNER SCRIPT SESUAI KEBUTUHAN (Google Ads, dll.)
+  Letakkan script iklan/banner di sini:
+-->
+  <script type="text/javascript">
+    // Banner / Ad script placeholder
+    // Contoh: Google AdSense, affiliate banner, dsb.
+    var BANNER_CONFIG = {
+      enabled: true,
+      imageUrl: 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI',
+      linkUrl: 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI',
+      altText: 'Banner'
+    };
+  </script>
+
+  <!-- ======================== INLINE CSS ======================== -->
+  <style>
+    #promoOverlay {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100dvh;
+      background: rgb(0 0 0 / .92);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 999999;
+      padding: 20px;
+      box-sizing: border-box
+    }
+
+    .overlay-content {
+      width: 100%;
+      max-width: 420px;
+      background: #240f15;
+      border-radius: 26px;
+      padding: 25px 20px;
+      box-sizing: border-box;
+      position: relative
+    }
+
+    .btn-primary {
+      display: block;
+      width: 100%;
+      padding: 15px 0;
+      margin-bottom: 14px;
+      border-radius: 18px;
+      font-weight: 600;
+      font-size: 16px;
+      text-align: center;
+      box-sizing: border-box
+    }
+
+    .logo-wrapper {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 15px
+    }
+
+    .logo-img {
+      width: 100%;
+      max-width: 180px;
+      height: auto;
+      display: block;
+      margin: auto;
+      animation: logoFloat 3s ease-in-out infinite
+    }
+
+    .overlay-image {
+      width: 100%;
+      border-radius: 16px;
+      margin-bottom: 18px
+    }
+
+    .btn-daftar {
+      background: linear-gradient(to right, #c1175f, #91134d);
+      color: #000
+    }
+
+    .btn-vip {
+      background: linear-gradient(to right, #c1175f, #91134d);
+      color: #000
+    }
+
+    .btn-server {
+      background: #e6005e;
+      color: #fff
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgb(0 0 0 / .4)
+    }
+
+    .btn-primary:active {
+      transform: scale(.97)
+    }
+
+    @keyframes fadeInScale {
+      from {
+        opacity: 0;
+        transform: scale(.92)
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1)
+      }
+    }
+
+    @keyframes logoFloat {
+      0% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-6px)
+      }
+
+      100% {
+        transform: translateY(0)
+      }
+    }
+
+    @media (max-width:480px) {
+      .overlay-content {
+        padding: 20px 15px
+      }
+
+      .btn-primary {
+        font-size: 14px;
+        padding: 13px
+      }
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 36px;
+      height: 36px;
+      border: none;
+      border-radius: 50%;
+      background: #1c2138;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+      transition: 0.2s
+    }
+
+    .close-btn:hover {
+      background: red;
+      transform: scale(1.1)
+    }
+  </style>
+  <style>
+    /* ---- RESET & BASE ---- */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #d400ff;
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #d400ff;
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    a:hover {
+      color: #0000ff;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    /* ---- CONTAINER ---- */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    /* ---- GRID SYSTEM ---- */
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+
+    .col {
+      padding: 0 15px;
+    }
+
+    .col-12 {
+      width: 100%;
+    }
+
+    .col-8 {
+      width: 66.666%;
+    }
+
+    .col-6 {
+      width: 50%;
+    }
+
+    .col-4 {
+      width: 33.333%;
+    }
+
+    .col-3 {
+      width: 25%;
+    }
+
+    /* ================================================================
+   HEADER
+   ================================================================ */
+    .header-container {
+      background: #2a2a2a;
+      border-bottom: 2px solid #f0f0f0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header {
+      padding: 12px 0;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* ---- LOGO ---- */
+    .logo-container {
+      flex-shrink: 0;
+    }
+
+    .logo-container a {
+      display: inline-block;
+    }
+
+    .logo-container img {
+      max-height: 60px;
+      width: auto;
+    }
+
+    /* ---- DESKTOP NAV ---- */
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-desktop a {
+      display: inline-block;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #d400ff;
+      border-radius: 4px;
+      transition: background .2s, color .2s;
+    }
+
+    .nav-desktop a:hover {
+      background: #d400ff;
+      color: #fff;
+    }
+
+    /* ---- SEARCH ---- */
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 2px solid #e0e0e0;
+      border-radius: 5px;
+      overflow: hidden;
+      max-width: 320px;
+      width: 100%;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      padding: 9px 12px;
+      font-size: 13px;
+      flex: 1;
+      font-family: inherit;
+    }
+
+    .search-box button {
+      background: #d400ff;
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .search-box button:hover {
+      background: #0000ff;
+    }
+
+    /* ---- MINI CART ---- */
+    .mini-cart a {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #d400ff;
+    }
+
+    .mini-cart .cart-icon {
+      font-size: 22px;
+    }
+
+    .mini-cart .cart-count {
+      background: #d400ff;
+      color: #fff;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* ---- HAMBURGER ---- */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 3px;
+      background: #d400ff;
+      border-radius: 2px;
+      transition: .3s;
+    }
+
+    /* ---- MOBILE NAV ---- */
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      background: #fafafa;
+      border-top: 1px solid #e0e0e0;
+      padding: 10px 0;
+    }
+
+    .nav-mobile.active {
+      display: flex;
+    }
+
+    .nav-mobile a {
+      display: block;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #d400ff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .nav-mobile a:hover {
+      background: #f0f0f0;
+      color: #d400ff;
+    }
+
+    /* ================================================================
+   BREADCRUMB
+   ================================================================ */
+    .breadcrumbs {
+      background: #f9f9f9;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 13px;
+    }
+
+    .breadcrumbs ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .breadcrumbs li {
+      color: #888;
+    }
+
+    .breadcrumbs li a {
+      color: #555;
+    }
+
+    .breadcrumbs li a:hover {
+      color: #d400ff;
+      text-decoration: underline;
+    }
+
+    .breadcrumbs .sep {
+      margin: 0 2px;
+      color: #bbb;
+    }
+
+    /* ================================================================
+   PRODUCT AREA
+   ================================================================ */
+    .product-section {
+      padding: 30px 0;
+    }
+
+    /* ---- BANNER PROMO (di atas gambar) ---- */
+    .product-banner {
+      margin-bottom: 18px;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+    }
+
+    .product-banner img {
+      width: 100%;
+      display: block;
+    }
+
+    .product-banner .banner-caption {
+      background: #d400ff;
+      color: #fff;
+      text-align: center;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+
+    .product-banner .banner-caption strong {
+      font-weight: 700;
+    }
+
+    /* ---- IMAGE BOX ---- */
+    .product-img-box {
+      position: relative;
+    }
+
+    .product-img-box .main-image {
+      border: 1px solid #eee;
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .product-img-box .main-image img {
+      width: 100%;
+      cursor: zoom-in;
+    }
+
+    .product-img-box .thumb-list {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .product-img-box .thumb-list li {
+      width: 70px;
+      height: 70px;
+      border: 2px solid #e0e0e0;
+      border-radius: 4px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color .2s;
+    }
+
+    .product-img-box .thumb-list li:hover,
+    .product-img-box .thumb-list li.active {
+      border-color: #d400ff;
+    }
+
+    .product-img-box .thumb-list li img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .img-actions {
+      margin-top: 10px;
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .img-actions a {
+      color: #000;
+      font-weight: 600;
+    }
+
+    .img-actions a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---- PRODUCT DETAIL ---- */
+    .product-detail {
+      padding-left: 10px;
+    }
+
+    .product-detail .product-name h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #222;
+      margin-bottom: 6px;
+    }
+
+    .product-detail .product-sku {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 4px;
+    }
+
+    .product-detail .availability {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .product-detail .availability.in-stock {
+      color: #2e7d32;
+    }
+
+    .product-detail .availability.out-of-stock {
+      color: #d400ff;
+    }
+
+    .product-detail .short-desc {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 18px;
+      line-height: 1.7;
+    }
+
+    /* ---- HARGA ---- */
+    .price-box {
+      margin-bottom: 16px;
+    }
+
+    .price-box .special-price {
+      font-size: 28px;
+      font-weight: 800;
+      color: #d400ff;
+    }
+
+    .price-box .old-price {
+      font-size: 16px;
+      color: #999;
+      text-decoration: line-through;
+      margin-left: 10px;
+    }
+
+    .price-box .price-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #888;
+    }
+
+    .promo-badges {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .promo-badges a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #000;
+      padding: 6px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      transition: background .2s;
+    }
+
+    .promo-badges a:hover {
+      background: #f5f5dc;
+    }
+
+    .promo-badges a img {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* ---- QTY & ADD TO CART ---- */
+    .add-to-cart-box{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .qty-wrapper {
+      display: flex;
+      align-items: center;
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .qty-wrapper button {
+      background: #f5f5f5;
+      border: none;
+      width: 36px;
+      height: 40px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #d400ff;
+      transition: background .2s;
+    }
+
+    .qty-wrapper button:hover {
+      background: #e0e0e0;
+    }
+
+    .qty-wrapper input {
+      width: 50px;
+      height: 40px;
+      text-align: center;
+      border: none;
+      border-left: 1px solid #ddd;
+      border-right: 1px solid #ddd;font-size: 15px;
+      font-weight: 600;
+      font-family: inherit;
+      outline: none;
+    }
+
+    .btn-add-cart {
+      background: #d400ff;
+      color: #fff;
+      border: none;
+      padding: 11px 30px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background .2s;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+
+    .btn-add-cart:hover {
+      background: #0000ff;
+    }
+
+    .extra-links {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+
+    .extra-links a {
+      color: #555;
+      font-weight: 500;
+    }
+
+    .extra-links a:hover {
+      color: #d400ff;
+      text-decoration: underline;
+    }
+
+    /* ---- LOGIN/REGISTER BOX ---- */
+    .login-register-box {
+      padding: 14px 16px;
+      background: #f7f7f7;
+      border: 1px solid #e0e0e0;
+      border-radius: 5px;
+      margin-bottom: 18px;
+    }
+
+    .login-register-box p {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .login-register-box .btn-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-login,
+    .btn-register {
+      flex: 1;
+      min-width: 110px;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .2s;
+      display: inline-block;
+    }
+
+    .btn-login {
+      background: #d400ff;
+      color: #fff;
+      border: 2px solid #2196F3;
+    }
+
+    .btn-login:hover {
+      background: #0000ff;
+      border-color: #0000ff;
+      color: #fff;
+    }
+
+    .btn-register {
+      background: #fff;
+      color: #d400ff;
+      border: 2px solid #2196F3;
+    }
+
+    .btn-register:hover {
+      background: #d400ff;
+      color: #fff;
+    }
+
+    /* ---- SOCIAL SHARE ---- */
+    .social-share {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .social-share a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #eee;
+      color: #555;
+      font-size: 16px;
+      transition: background .2s, color .2s;
+    }
+
+    .social-share a:hover {
+      background: #d400ff;
+      color: #fff;
+    }
+
+    /* ================================================================
+   PRODUCT TABS
+   ================================================================ */
+    .product-tabs-section {
+      padding: 30px 0 40px;
+    }
+
+    .tabs-nav {
+      display: flex;
+      border-bottom: 2px solid #e0e0e0;
+      margin-bottom: 20px;
+    }
+
+    .tabs-nav button {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      transition: all .2s;
+      font-family: inherit;
+      margin-bottom: -2px;
+    }
+
+    .tabs-nav button:hover {
+      color: #d400ff;
+    }
+
+    .tabs-nav button.active {
+      color: #d400ff;
+      border-bottom-color: #d400ff;
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .tab-content h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #222;
+    }
+
+    .tab-content p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 12px;
+    }
+
+    .tab-content ul.detail-list {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .tab-content ul.detail-list li {
+      list-style: disc;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 4px;
+    }
+
+    /* ================================================================
+   FOOTER
+   ================================================================ */
+    .footer-container {
+      background: #2a2a2a;
+      color: #ccc;
+      padding: 40px 0 0;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .footer-col h3 {
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #444;
+    }
+
+    .footer-col p {
+      font-size: 13px;
+      line-height: 1.7;
+      color: #aaa;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+      color: #aaa;
+      font-size: 13px;
+      transition: color .2s;
+    }
+
+    .footer-col ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-col .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .footer-col .contact-item .icon {
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .footer-col .social-links {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .footer-col .social-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #444;
+      color: #ccc;
+      font-size: 14px;
+      transition: background .2s, color .2s;
+    }
+
+    .footer-col .social-links a:hover {
+      background: #d400ff;
+      color: #fff;
+    }
+
+    .footer-col .payment-icons {
+      margin-top: 14px;
+    }
+
+    .footer-col .payment-icons img {
+      max-height: 30px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #444;
+      margin-top: 30px;
+      padding: 16px 0;
+      text-align: center;
+    }
+
+    .footer-bottom p {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .footer-bottom .footer-links {
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom .footer-links a {
+      color: #aaa;
+      font-size: 12px;
+      margin: 0 8px;
+    }
+
+    .footer-bottom .footer-links a:hover {
+      color: #fff;
+    }
+
+    /* ---- BACK TO TOP ---- */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #d400ff;
+      color: #fff;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+      transition: background .2s;
+      z-index: 999;
+    }
+
+    .back-to-top:hover {
+      background: #0000ff;
+    }
+
+    .back-to-top.visible {
+      display: flex;
+    }
+
+    /* ================================================================
+   POPUP / MODAL
+   ================================================================ */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .6);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-box {background: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      max-width: 500px;
+      width: 90%;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, .2);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-box .modal-close {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      background: none;
+      border: none;
+      font-size: 22px;
+      cursor: pointer;
+      color: #888;
+      transition: color .2s;
+    }
+
+    .modal-box .modal-close:hover {
+      color: #d400ff;
+    }
+
+    .modal-box h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .modal-box p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    /* ---- FORM INSIDE MODAL ---- */
+    .modal-box .form-group {
+      margin-bottom: 14px;
+    }
+
+    .modal-box .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #d400ff;
+    }
+
+    .modal-box .form-group label em {
+      color: #d400ff;
+    }
+
+    .modal-box .form-group input,
+    .modal-box .form-group textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color .2s;
+    }
+
+    .modal-box .form-group input:focus,
+    .modal-box .form-group textarea:focus {
+      border-color: #d400ff;
+    }
+
+    .modal-box .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .modal-box .btn-submit {
+      background: #d400ff;
+      color: #fff;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .modal-box .btn-submit:hover {
+      background: #0000ff;
+    }
+
+    /* ================================================================
+   RESPONSIVE - TABLET
+   ================================================================ */
+    @media (max-width: 992px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .col-4 {
+        width: 50%;
+      }
+
+      .col-8 {
+        width: 50%;
+      }
+
+      .col-3 {
+        width: 50%;
+      }
+
+      .product-detail {
+        padding-left: 0;
+        margin-top: 10px;
+      }
+    }
+
+    /* ================================================================
+   RESPONSIVE - MOBILE
+   ================================================================ */
+    @media (max-width: 768px) {
+      .nav-desktop {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .header-content {
+        flex-wrap: wrap;
+      }
+
+      .search-box {
+        max-width: 100%;
+        order: 10;
+        margin-top: 8px;
+      }
+
+      .row {
+        flex-direction: column;
+      }
+
+      .col-12,
+      .col-8,
+      .col-6,
+      .col-4,
+      .col-3 {
+        width: 100%;
+      }
+
+      .product-detail {
+        padding-left: 0;
+        margin-top: 20px;
+      }
+
+      .product-detail .product-name h1 {
+        font-size: 20px;
+      }
+
+      .price-box .special-price {
+        font-size: 24px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tabs-nav {
+        overflow-x: auto;
+      }
+
+      .tabs-nav button {
+        padding: 10px 16px;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+
+      .back-to-top {
+        bottom: 16px;
+        right: 16px;
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .product-detail .product-name h1 {
+        font-size: 18px;
+      }
+
+      .price-box .special-price {
+        font-size: 22px;
+      }
+
+      .btn-add-cart {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+
+      .add-to-cart-box {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .qty-wrapper {
+        align-self: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<!-- ================================================================
+     BODY
+     ================================================================ -->
+
+<body>
+
+  <!-- ======================== NOSCRIPT ======================== -->
+  <noscript>
+    <div style="background:#fff3cd;color:#856404;padding:12px 20px;text-align:center;font-size:14px;">
+      <strong>JavaScript seems to be disabled in your browser.</strong><br />
+      You must have JavaScript enabled to utilize the full functionality of this website.
+    </div>
+  </noscript>
+
+  <!-- ================================================================
+     HEADER
+     ================================================================ -->
+  <header class="header-container">
+    <div class="container">
+      <div class="header">
+        <div class="header-content">
+
+          <!-- ==== LOGO ==== -->
+          <!--
+          GANTI URL LOGO DI BAWAH INI:
+          - Ubah src="" menjadi URL logo Anda
+          - Ubah alt="" sesuai nama toko/brand
+          - Ubah href="/" ke halaman utama Anda
+        -->
+          <div class="logo-container">
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="NONO4D" class="logo">
+              <img id="site-logo"
+                src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNCJqdthmug6phTy8I9wo1nmDLu0s8q9uAsmmm6TYJMrpOKXMlDxe0kKUmRK_k80-pJ7TlDlYaQJOpb168yB88rYb6hSmFZ3OSO_o9Uj7UCYuWiNAYjeRyl7Cp3wwa3-f_XFnWHxKMysXq7SkYcTXgQT2CQG-R5MqxFYr0U46SZ2k7Z0R5WPVZR80Nf7s/s1600/nono4d_kilap_.gif"
+                alt="LOGO NONO4D" />
+            </a>
+          </div>
+
+          <!-- ==== DESKTOP NAVIGATION ==== -->
+          <nav class="nav-desktop" id="navDesktop">
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D DAFTAR</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D LOGIN</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D LINK</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D SITUS</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D RESMI</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D TOTO</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">NONO4D SLOT</a>
+          </nav>
+
+          <!-- ==== SEARCH ==== -->
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search entire store here..." maxlength="128"
+              aria-label="Search" />
+            <button type="button" id="searchBtn" aria-label="Search">Search</button>
+          </div>
+
+          <!-- ==== MINI CART ==== -->
+          <div class="mini-cart">
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="View Cart">
+              <span class="cart-icon">&#128722;</span>
+              <span class="cart-count" id="cartCount">0</span>
+            </a>
+          </div>
+
+          <!-- ==== HAMBURGER (Mobile) ==== -->
+          <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu">
+            <span></span><span></span><span></span>
+          </button>
+
+        </div><!-- /header-content -->
+      </div><!-- /header -->
+
+      <!-- ==== MOBILE NAVIGATION ==== -->
+      <nav class="nav-mobile" id="navMobile">
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Game Online</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Arena Gaming</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Link Resmi</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Freedom Play</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Game Terbaik</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Sering Dimainkan</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Fun Game</a>
+        <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Game Vip</a>
+      </nav>
+
+    </div><!-- /container -->
+  </header>
+
+  <!-- ================================================================
+     BREADCRUMB
+     ================================================================ -->
+  <div class="breadcrumbs">
+    <div class="container">
+      <ul>
+        <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Go to Home Page">NONO4D</a> <span class="sep">/</span></li>
+        <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">DAFTAR</a> <span class="sep">/</span></li>
+        <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">LOGIN</a> <span class="sep">/</span></li>
+        <li><strong>NONO4D - Link Alternatif Toto 4D Khusus Login & Daftar Terbaru</strong></li>
+      </ul>
+    </div>
+  </div>
+  <style>
+    .n-columns-2 {
+      width: 100vw;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .n-columns-2 a {
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      border-radius: 10px;
+      padding: 14px 10px;
+      margin: 5px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* --- LOGIN BUTTON --- */
+    .login {
+      color: #fff !important;
+      background: linear-gradient(135deg, #d400ff 0%, #d400ff 50%, #d400ff 100%);
+      border: 2px solid #2196F3;
+    }
+
+    .login:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #00001A 0%, #00001A 50%, #00001A 100%);
+      box-shadow: 0 0 20px #d400ff;
+    }
+
+    /* --- REGISTER BUTTON --- */
+    .register {
+      color: #fff !important;
+      background: linear-gradient(135deg, #d400ff 0%, #d400ff 50%, #d400ff 100%);
+      border: 2px solid #2196F3;
+    }
+
+    .register:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #00001A 0%, #00001A 50%, #00001A 100%);
+      box-shadow: 0 0 20px #d400ff;
+    }
+  </style>
+
+  <div class="n-columns-2" style="font-size: 20px;">
+    <a href="https://thekatarniasarai.com/amp-content/" target="_blank" rel="nofollow noreferrer" class="login">LOGIN</a>
+    <a href="https://thekatarniasarai.com/amp-content/" target="_blank" rel="nofollow noreferrer" class="register">DAFTAR</a>
+  </div>
+  <!-- ================================================================
+     PRODUCT SECTION
+     ================================================================ -->
+  <section class="product-section">
+    <div class="container">
+      <form id="product_addtocart_form" method="post" action="/">
+        <div class="row">
+
+          <!-- ======== KOLOM KIRI: BANNER + GAMBAR ======== -->
+          <div class="col col-4">
+
+            <!-- Banner Promo -->
+            <div class="product-banner" id="promoBanner">
+              <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Promo Banner">
+                <!--
+                GANTI URL BANNER DI BAWAH INI:
+              -->
+                <img id="bannerImage" src="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI"
+                  alt="Promo Banner" onerror="this.style.display='none'" />
+              </a>
+
+            </div>
+
+            <!-- Gambar Produk Utama -->
+            <div class="product-img-box">
+              <div class="main-image">
+              </div>
+
+              <!-- Thumbnail -->
+              <ul class="thumb-list" id="thumbList">
+                <liclass="active"
+                  onclick="changeImage(this, 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI')">
+                  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" alt="NONO4D" />
+                </li>
+                <li onclick="changeImage(this, 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI')">
+                  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" alt="NONO4D" />
+                </li>
+                <li onclick="changeImage(this, 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI')">
+                  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" alt="NONO4D" />
+                </li>
+                <li onclick="changeImage(this, 'https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI')">
+                  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" alt="NONO4D" />
+                </li>
+              </ul>
+
+              <!-- Aksi gambar -->
+              <div class="img-actions">
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" id="askQuestionLink">&#10067; Ask A Question</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" id="viewLargeLink">&#128269; View Large</a>
+              </div>
+            </div>
+
+          </div><!-- /col kiri -->
+
+          <!-- ======== KOLOM KANAN: DETAIL PRODUK ======== -->
+          <div class="col col-8">
+            <div class="product-detail">
+
+              <!-- Nama Produk -->
+              <div class="product-name">
+                <h1>NONO4D - Link Alternatif Toto 4D Khusus Login & Daftar Terbaru</h1>
+              </div>
+              <p class="availability in-stock">&#10003; In Stock</p>
+
+              <!-- Deskripsi Singkat -->
+              <p class="short-desc">NONO4D memberikan link alternatif toto 4d khusus bagi pengguna, untuk login dan daftar terbaru yang membuat permainan semakin mudah dijangkau dan di akses.</p>
+
+              <!-- Harga -->
+              <div class="price-box">
+                <span class="price-label">Special Price</span>
+                <span class="special-price" id="product-price">Rp. 10.000</span>
+                <span class="old-price" id="old-price">Rp. 100.000</span>
+              </div>
+
+              <!-- Badge Promo -->
+              <div class="promo-badges">
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" id="freeDeliveryLink">&#128666; Free In Home
+                  Delivery</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" id="priceMatchLink">&#10004; 100% Price Match
+                  Guarantee</a>
+              </div>
+
+              <!-- Qty & Add to Cart -->
+              <div class="add-to-cart-box">
+                <div class="qty-wrapper">
+                  <button type="button" id="qtyMinus" aria-label="Decrease quantity">&#8722;</button>
+                  <input type="text" name="qty" id="qty" value="1" maxlength="4" aria-label="Quantity" />
+                  <button type="button" id="qtyPlus" aria-label="Increase quantity">&#43;</button>
+                </div>
+                <button type="button" class="btn-add-cart" id="addToCartBtn">&#128722; Add to
+                  Cart</button>
+              </div>
+
+              <!-- Extra Links -->
+              <div class="extra-links">
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">&#10084; Add to Wishlist</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">&#9878; Compare</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">&#9993; Email to a Friend</a>
+              </div>
+
+              <!-- Login / Daftar -->
+              <div class="login-register-box">
+                <div class="btn-group">
+                  <a href="https://thekatarniasarai.com/amp-content/" class="btn-login">LOGIN</a>
+                  <a href="https://thekatarniasarai.com/amp-content/" class="btn-login">REGISTER</a>
+                </div>
+              </div>
+
+              <!-- Social Share -->
+              <div class="social-share">
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Share on Facebook" aria-label="Facebook">f</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Share on Twitter" aria-label="Twitter">t</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Share on Pinterest" aria-label="Pinterest">p</a>
+                <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Share via Email" aria-label="Email">&#9993;</a>
+              </div>
+
+            </div><!-- /product-detail -->
+          </div><!-- /col kanan -->
+
+        </div><!-- /row -->
+
+        <!-- Hidden Fields -->
+        <input type="hidden" name="product" value="2129" />
+        <input type="hidden" name="related_product" value="" />
+      </form>
+    </div><!-- /container -->
+  </section>
+
+  <!-- ================================================================
+     PRODUCT TABS (Description only — Reviews dihapus)
+     ================================================================ -->
+<section class="product-tabs-section">
+    <div class="container">
+
+      <div class="tabs-nav" id="tabsNav">
+        <button class="active" data-tab="tab-description">Description</button>
+        <!-- TAB REVIEWS DIHAPUS SESUAI PERMINTAAN -->
+      </div>
+
+      <!-- TAB: Description -->
+      <div class="tab-content active" id="tab-description">
+        <h2>TENTANG NONO4D</h2>
+        <p><strong><a href="https://thekatarniasarai.com/">NONO4D</a></strong> adalah link situs game toto 4d online yang melayani permainan menguntungkan serta memberikan jackpot melimpah. NONO4D menjadi salah satu daya tarik para pecinta togel 2d, 3d, dan 4d, dikarenakan nono4d menyediakan beberapa jenis togel yang menarik serta promo yang terbaik.</p>
+      </div>
+
+    </div><!-- /container -->
+  </section>
+
+ 
+<!-- =========================================
+     SECTION REVIEW PEMAIN NONO4D
+     ========================================= -->
+<section class="rb-review-section" id="review-pemain">
+  <div class="rb-review-container">
+
+    <header class="rb-review-header">
+      <span class="rb-review-kicker">Ulasan Pengguna</span>
+      <h2>Review Layanan Login & Daftar NONO4D</h2>
+      <p>
+        Kenali fitur link alternatif TOTO 4D NONO4D,
+        mulai dari kemudahan login, pendaftaran akun,
+        hingga informasi layanan platform.
+      </p>
+    </header>
+
+    <!-- Rating Summary -->
+    <div class="rb-review-summary">
+      <div class="rb-summary-score">4.9</div>
+      <div class="rb-summary-info">
+        <div class="rb-summary-stars">★★★★★</div>
+        <strong>Penilaian Layanan</strong>
+        <span>
+          Aspek yang dapat dinilai meliputi akses alternatif,
+          navigasi halaman, panduan login, dan informasi pendaftaran.
+        </span>
+      </div>
+    </div>
+
+    <!-- Grid Review -->
+    <div class="rb-review-grid">
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">RW</div>
+          <div>
+            <h3>Rendra Wijaya</h3>
+            <span>Jakarta</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Informasi link alternatif NONO4D cukup mudah ditemukan.
+          Panduan akses login TOTO 4D juga disusun dengan jelas
+          sehingga lebih mudah dipahami."
+        </p>
+        <span class="rb-badge">Link Alternatif</span>
+      </article>
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">MK</div>
+          <div>
+            <h3>Melati Kusuma</h3>
+            <span>Bandung</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Bagian pendaftaran akun memiliki alur informasi
+          yang sederhana. Penjelasan mengenai langkah daftar
+          juga mudah diikuti."
+        </p>
+        <span class="rb-badge">Panduan Daftar</span>
+      </article>
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">AS</div>
+          <div>
+            <h3>Arif Setiawan</h3>
+            <span>Surabaya</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Informasi login NONO4D disajikan secara ringkas.
+          Pengunjung bisa mengenali menu dan ketentuan
+          akses sebelum menggunakan layanan."
+        </p>
+        <span class="rb-badge">Informasi Login</span>
+      </article>
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">KM</div>
+          <div>
+            <h3>Kirana Maharani</h3>
+            <span>Medan</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Tampilan halaman TOTO 4D terlihat terstruktur.
+          Informasi mengenai akun dan navigasi dapat
+          ditemukan melalui menu yang tersedia."
+        </p>
+        <span class="rb-badge">Navigasi Praktis</span>
+      </article>
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">DA</div>
+          <div>
+            <h3>Dimas Ardiansyah</h3>
+            <span>Makassar</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Sebelum melakukan pendaftaran, saya selalu
+          memperhatikan alamat website, koneksi HTTPS,
+          serta kejelasan informasi layanan."
+        </p>
+        <span class="rb-badge">Keamanan Akses</span>
+      </article>
+
+      <article class="rb-review-card">
+        <div class="rb-review-top">
+          <div class="rb-avatar">TN</div>
+          <div>
+            <h3>Taufik Nurrohman</h3>
+            <span>Semarang</span>
+          </div>
+        </div>
+        <div class="rb-stars">★★★★★</div>
+        <p>
+          "Informasi NONO4D bisa dibaca melalui perangkat
+          desktop maupun ponsel. Susunan halaman membantu
+          menemukan informasi login dan daftar."
+        </p>
+        <span class="rb-badge">Multi Perangkat</span>
+      </article>
+
+    </div>
+
+    <div class="rb-review-note">
+      <strong>Catatan:</strong>
+      Konten ulasan ini merupakan contoh desain dan bukan
+      penilaian pengguna terverifikasi. Rating dan testimoni
+      aktual perlu diisi berdasarkan data pengguna yang nyata.
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+  /* =========================================
+     STYLE REVIEW PEMAIN NONO4D
+     ========================================= */
+  .rb-review-section {
+    background: linear-gradient(145deg, #0f0f0f 0%, #1a1a1a 100%);
+    padding: 60px 16px;
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color: #f5f5f5;
+  }
+
+  .rb-review-container {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .rb-review-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .rb-review-kicker {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255, 215, 0, 0.1);
+    border: 1px solid rgba(255, 215, 0, 0.35);
+    color: #d400ff;
+    font-size: 12px;
+    font-weight: 800;X
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .rb-review-header h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #fff;
+    margin: 0 0 12px;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.25);
+  }
+
+  .rb-review-header p {
+    color: #a1a1aa;
+    font-size: 15px;
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  /* SUMMARY */
+  .rb-review-summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    border-radius: 20px;
+    padding: 24px 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .rb-summary-score {
+    font-size: 52px;
+    font-weight: 900;
+    color: #d400ff;
+    line-height: 1;
+    text-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+  }
+
+  .rb-summary-stars {
+    color: #d400ff;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+  }
+
+  .rb-summary-info {
+    display: flex;
+    flex-direction: column;gap: 2px;
+  }
+
+  .rb-summary-info strong {
+    color: #fff;
+    font-size: 16px;
+  }
+
+  .rb-summary-info span {
+    color: #a1a1aa;
+    font-size: 13px;
+  }
+
+  /* GRID */
+  .rb-review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .rb-review-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 22px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .rb-review-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #d400ff, #b38f40);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .rb-review-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 215, 0, 0.4);
+    background: rgba(255, 215, 0, 0.04);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 215, 0, 0.15);
+  }
+
+  .rb-review-card:hover::before {
+    opacity: 1;
+  }
+
+  .rb-review-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .rb-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d400ff, #b38f40);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    color: #111;
+    flex-shrink: 0;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.35);
+  }
+
+  .rb-review-top h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .rb-review-top span {
+    font-size: 12px;
+    color: #a1a1aa;
+  }
+
+  .rb-stars {
+    color: #d400ff;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+
+  .rb-review-card p {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height:1.7;
+    color: #d4d4d8;
+  }
+
+  .rb-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(255, 215, 0, 0.12);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    color: #d400ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  /* NOTE */
+  .rb-review-note {
+    margin-top: 30px;
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid #d400ff;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #a1a1aa;
+  }
+
+  .rb-review-note strong {
+    color: #d400ff;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .rb-review-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .rb-review-section {
+      padding: 40px 14px;
+    }
+    .rb-review-header h2 {
+      font-size: 22px;
+    }
+    .rb-review-summary {
+      flex-direction: column;
+      text-align: center;
+      gap: 10px;
+      padding: 20px;
+    }
+    .rb-summary-score {
+      font-size: 44px;
+    }
+    .rb-review-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+    <!-- ================================================================
+     FOOTER
+     ================================================================ -->
+  <footer class="footer-container">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Footer Col 1: About Us -->
+        <div class="footer-col">
+          <h3>About Us</h3>
+          <p>NONO4D - Link Alternatif Toto 4D Khusus Login & Daftar Terbaru</p>
+          <div class="social-links">
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Facebook" aria-label="Facebook">f</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Twitter" aria-label="Twitter">t</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Instagram" aria-label="Instagram">i</a>
+            <a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI" title="Google" aria-label="Google">g</a>
+          </div>
+        </div>
+
+        <!-- Footer Col 2: My Account -->
+        <div class="footer-col">
+          <h3>Account</h3>
+          <ul>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Milik Saya</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Masuk</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Keranjang Saya</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Keinginan</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Biaya Keluar</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Col 3: Contact Links -->
+        <div class="footer-col">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Tentang Kami</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Kontak Resmi</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Keamanan</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Pemberitahuan</a></li>
+            <li><a href="https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI">Petunjuk Arah</a></li>
+          </ul>
+        </div><!-- Footer Col 4: Contact Info -->
+        <div class="footer-col">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <span class="icon">&#128205;</span>
+            <span>Indonesia</span>
+          </div>
+          <div class="contact-item">
+            <span class="icon">&#128222;</span>
+            <span style="font-size:16px; font-weight:700;">0976812794</span>
+          </div>
+          <div class="contact-item">
+            <span class="icon">&#9993;</span>
+
+          </div>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>Copyright 2014 - 2026 NONO4D. All Rights Reserved.</p>
+      </div>
+
+    </div><!-- /container -->
+  </footer>
+
+  <!-- ======================== BACK TO TOP ======================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#9650;</button>
+
+  <!-- ================================================================
+     MODALS / POPUPS
+     ================================================================ -->
+
+  <!-- Modal: Ask A Question -->
+  <div class="modal-overlay" id="modalAskQuestion">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modalAskQuestion')">&times;</button>
+      <h3>Ask a Question</h3>
+      <p style="margin-bottom:16px; color:#888; font-size:13px;">
+        About: <strong>Serta Sabrina Pewter Convertible Sleeper Sofa</strong>
+      </p>
+      <form id="askQuestionForm" onsubmit="return handleAskQuestion(event)">
+        <div class="form-group">
+          <label><em>*</em> Your Name</label>
+          <input type="text" name="name" required />
+        </div>
+        <div class="form-group">
+          <label><em>*</em> Your Email</label>
+          <input type="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label>Telephone</label>
+          <input type="tel" name="telephone" />
+        </div>
+        <div class="form-group">
+          <label><em>*</em> Your Message</label>
+          <textarea name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Free Delivery -->
+  <div class="modal-overlay" id="modalFreeDelivery">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modalFreeDelivery')">&times;</button>
+      <h3>&#128666; Free Local Delivery</h3>
+      <p>Free Local Delivery within Sacramento and surrounding areas (approximately 25 miles radius).</p>
+    </div>
+  </div>
+
+  <!-- Modal: Price Match -->
+  <div class="modal-overlay" id="modalPriceMatch">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modalPriceMatch')">&times;</button>
+      <h3>&#10004; 100% Price Match Guarantee</h3>
+      <p>We guarantee to match the price of any identical item from an authorized retailer. Contact us for
+        details.</p>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     SCHEMA.ORG STRUCTURED DATA
+     ================================================================ -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "NONO4D - Link Alternatif Toto 4D Khusus Login & Daftar Terbaru",
+  "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI",
+  "sku": "HIBURAN ONLINE",
+  "description": "NONO4D memberikan link alternatif toto 4d khusus bagi pengguna, untuk login dan daftar terbaru yang membuat permainan semakin mudah dijangkau dan di akses.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "IDR",
+    "price": "69000",
+    "availability": "https://schema.org/InStock",
+    "url": "https://blogger.googleusercontent.com/img/a/AVvXsEh6UeRgu_dPKdaT3fOmL8N2CmTvNVchDvzTT6R_gQ1b264mJRPlj_B0z85sb4U32FDEwAvIo8p9XMz_cfL4PCWuhgFYYsqDdwY9MJ1nH6ghb9LJOuUyDhFrNtOi-Z0KcUls-QKD-7Hw_6ahRpP8NoYz9bt7su9DSIS-bXhVARl_Tzn7KvK2AGmlsNF3ZbI"
+  }
+}
+</script>
+
+  <!-- ================================================================
+     JAVASCRIPT
+     ================================================================ -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ========================
+         HAMBURGER MENU (Mobile)
+         ======================== */
+      var hamburger = document.getElementById('hamburgerBtn');
+      var navMobile = document.getElementById('navMobile');
+
+      hamburger.addEventListener('click', function () {
+        navMobile.classList.toggle('active');
+      });
+
+      // Tutup mobile nav saat klik link
+      navMobile.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          navMobile.classList.remove('active');
+        });
+      });
+
+      /* ========================
+         QUANTITY +/-
+         ======================== */
+      var qtyInput = document.getElementById('qty');
+      document.getElementById('qtyPlus').addEventListener('click', function () {
+        var val = parseInt(qtyInput.value) || 1;
+        qtyInput.value = val + 1;
+      });
+      document.getElementById('qtyMinus').addEventListener('click', function () {
+        var val = parseInt(qtyInput.value) || 1;
+        if (val > 1) qtyInput.value = val - 1;
+      });
+
+      /* ========================
+         TABS
+         ======================== */
+      var tabButtons = document.querySelectorAll('#tabsNav button');
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          // Nonaktifkan semua
+          tabButtons.forEach(function (b) { b.classList.remove('active'); });
+          document.querySelectorAll('.tab-content').forEach(function (tc) { tc.classList.remove('active'); });
+          // Aktifkan yang dipilih
+          btn.classList.add('active');
+          var target = document.getElementById(btn.getAttribute('data-tab'));
+          if (target) target.classList.add('active');
+        });
+      });
+
+      /* ========================
+         MODALS
+         ======================== */
+      // Buka modal
+      document.getElementById('askQuestionLink').addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal('modalAskQuestion');
+      });
+      document.getElementById('freeDeliveryLink').addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal('modalFreeDelivery');
+      });
+      document.getElementById('priceMatchLink').addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal('modalPriceMatch');
+      });
+
+      // Tutup modal saat klik overlay
+      document.querySelectorAll('.modal-overlay').forEach(function (overlay) {
+        overlay.addEventListener('click', function (e) {
+          if (e.target === overlay) overlay.classList.remove('active');
+        });
+      });
+
+      /* ========================
+         BACK TO TOP
+         ======================== */
+      var backToTop = document.getElementById('backToTop');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 300) {
+          backToTop.classList.add('visible');
+        } else {
+          backToTop.classList.remove('visible');
+        }
+      });
+      backToTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      /* ========================
+         BANNER SCRIPT LOGIC
+         ======================== */
+      if (typeof BANNER_CONFIG !== 'undefined' && BANNER_CONFIG.enabled) {
+        var bannerImg = document.getElementById('bannerImage');
+        if (bannerImg && BANNER_CONFIG.imageUrl) {
+          bannerImg.src = BANNER_CONFIG.imageUrl;
+        }
+      }
+
+    })();
+
+    /* ========================
+       GLOBAL FUNCTIONS
+       ======================== */
+
+    // Ganti gambar utama produk dari thumbnail
+    function changeImage(thumbEl, newSrc) {
+      document.getElementById('mainProductImage').src = newSrc;
+      document.querySelectorAll('#thumbList li').forEach(function (li) {
+        li.classList.remove('active');
+      });
+      thumbEl.classList.add('active');
+    }
+
+    // Buka modal
+    function openModal(id) {
+      var m = document.getElementById(id);
+      if (m) m.classList.add('active');
+    }
+
+    // Tutup modal
+    function closeModal(id) {
+      var m = document.getElementById(id);
+      if (m) m.classList.remove('active');
+    }
+
+    // Handle ask question form
+    function handleAskQuestion(e) {
+      e.preventDefault();
+      alert('Your question has been submitted. We will respond shortly!');
+      closeModal('modalAskQuestion');
+      return false;
+    }
+
+    /**
+     * ========================
+     * LOGO CHANGER UTILITY
+     * ========================
+     * Panggil fungsi ini untuk mengganti logo secara dinamis:
+     *
+     *   changeLogo('https://example.com/my-new-logo.png');
+     *
+     */
+    function changeLogo(newLogoUrl) {
+      var logo = document.getElementById('site-logo');
+      if (logo && newLogoUrl) {
+        logo.src = newLogoUrl;
+      }
+    }
+
+    /**
+     * ========================
+     * FAVICON CHANGER UTILITY
+     * ========================
+     * Panggil fungsi ini untuk mengganti favicon secara dinamis:
+     *
+     *   changeFavicon('https://example.com/my-favicon.ico');
+     *
+     */
+    function changeFavicon(newFaviconUrl) {
+      var links = document.querySelectorAll("link[rel*='icon']");
+      links.forEach(function (link) {
+        link.href = newFaviconUrl;
+      });
+    }
+  </script>
+  <!-- OVERLAY START -->
+
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"42fe7cbce9b14e1aad851fad08772a7d","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"a67587ef769043d3b496f609d6c196f6","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"39ef1ee4d017462c8c596353de366ddc","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"842815aabf3d4d7ba4d93c544672d34d","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"db62e8832d6d4786b47d82b490127292","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9f2b888cfe7b3e31',t:'MTc3NzI2ODg1NQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"bbd91b59beae4c258efc6d8654766e75","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9fa22928b804a8e1',t:'MTc3ODUxMjc1NA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"08ced299f979495cadb175cfc9bdeafe","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+    data-cf-beacon='{"version":"2024.11.0","token":"9adda3f58d7f4120a50af4bddb37f2fa","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+    data-cf-beacon='{"version":"2024.11.0","token":"5f6aaf95e151409b89223caa92863a4b","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+    data-cf-beacon='{"version":"2024.11.0","token":"049834262fba4a7eabf7d67780af9a25","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+    data-cf-beacon='{"version":"2024.11.0","token":"633442d4d9b54f1c91eadc0656a50650","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+    data-cf-beacon='{"version":"2024.11.0","token":"633442d4d9b54f1c91eadc0656a50650","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+    integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="data-cf-beacon='{"version":"2024.11.0","token":"f97b3d16d2ed451490c6d7c4bf7d129b","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"970f320129624ef994bd771211e4371c","r":1}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"33313659a5544b48824875d995352d73","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"a69cbd58353444548c126eaf09db98ad","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"3d1d693318524b298821297937d1265d","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
